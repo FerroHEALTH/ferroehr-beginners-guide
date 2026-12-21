@@ -1,0 +1,3 @@
+{
+  "q": "SELECT c/uid/value FROM EHR e CONTAINS COMPOSITION c WHERE e/ehr_id/value = '7fab0168-e79f-456f-b271-02050dabaa43' AND c/archetype_details/template_id/value = 'Online_Customer_Order_v0'"
+}
